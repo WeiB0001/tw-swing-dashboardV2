@@ -1,5 +1,5 @@
 {
- "cash": 2919.4987300000103,
+ "cash": 28343.145970000012,
  "positions": [
   {
    "code": "3045",
@@ -7,20 +7,9 @@
    "shares": 182,
    "entry": 124.0,
    "entry_date": "2026-11-24",
-   "held": 6,
+   "held": 7,
    "stop": 119.38,
    "target1": 132.61,
-   "pattern": "弱勢未止跌"
-  },
-  {
-   "code": "3443",
-   "name": "創意",
-   "shares": 4,
-   "entry": 4945.0,
-   "entry_date": "2026-11-24",
-   "held": 6,
-   "stop": 4777.12,
-   "target1": 6365.46,
    "pattern": "弱勢未止跌"
   },
   {
@@ -35,7 +24,15 @@
    "pattern": "弱勢未止跌"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "code": "2801",
+   "budget": 28343.15,
+   "stop": 24.6,
+   "target1": 27.56,
+   "pattern": "低檔止跌轉強"
+  }
+ ],
  "trades": [
   {
    "code": "2845",
@@ -444,6 +441,18 @@
    "reason": "停損",
    "held": 2,
    "pattern": "區間整理"
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "entry_date": "2026-11-24",
+   "exit_date": "2026-12-03",
+   "entry": 4945.0,
+   "exit": 6365.46,
+   "net_pct": 28.43,
+   "reason": "達標",
+   "held": 7,
+   "pattern": "弱勢未止跌"
   }
  ],
  "equity": [
@@ -781,8 +790,13 @@
    "date": "2026-12-02",
    "equity": 73609.6,
    "index": null
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 73277.97,
+   "index": 41252.01
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-02"
+ "last_date": "2026-12-03"
 }

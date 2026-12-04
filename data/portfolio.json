@@ -1,5 +1,5 @@
 {
- "cash": 28343.145970000012,
+ "cash": 1.4470950000104494,
  "positions": [
   {
    "code": "3045",
@@ -7,7 +7,7 @@
    "shares": 182,
    "entry": 124.0,
    "entry_date": "2026-11-24",
-   "held": 7,
+   "held": 8,
    "stop": 119.38,
    "target1": 132.61,
    "pattern": "弱勢未止跌"
@@ -22,17 +22,20 @@
    "stop": 39.59,
    "target1": 47.42,
    "pattern": "弱勢未止跌"
-  }
- ],
- "pending": [
+  },
   {
    "code": "2801",
-   "budget": 28343.15,
+   "name": "彰銀",
+   "shares": 1099,
+   "entry": 25.75,
+   "entry_date": "2026-12-04",
+   "held": 0,
    "stop": 24.6,
    "target1": 27.56,
    "pattern": "低檔止跌轉強"
   }
  ],
+ "pending": [],
  "trades": [
   {
    "code": "2845",
@@ -795,8 +798,13 @@
    "date": "2026-12-03",
    "equity": 73277.97,
    "index": 41252.01
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 73237.27,
+   "index": 42043.09
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-03"
+ "last_date": "2026-12-04"
 }

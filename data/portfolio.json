@@ -1,36 +1,36 @@
 {
- "cash": 22808.18559500001,
+ "cash": 21994.65569000001,
  "positions": [
-  {
-   "code": "0055",
-   "name": "元大MSCI金融",
-   "shares": 553,
-   "entry": 40.94,
-   "entry_date": "2026-11-24",
-   "held": 7,
-   "stop": 39.59,
-   "target1": 47.42,
-   "pattern": "弱勢未止跌"
-  },
   {
    "code": "2801",
    "name": "彰銀",
    "shares": 1099,
    "entry": 25.75,
    "entry_date": "2026-12-04",
-   "held": 2,
+   "held": 3,
    "stop": 24.6,
    "target1": 27.56,
    "pattern": "低檔止跌轉強"
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "shares": 160,
+   "entry": 141.5,
+   "entry_date": "2026-12-09",
+   "held": 0,
+   "stop": 131.49,
+   "target1": 177.0,
+   "pattern": "多頭回檔"
   }
  ],
  "pending": [
   {
-   "code": "3715",
-   "budget": 22808.19,
-   "stop": 131.49,
-   "target1": 177.0,
-   "pattern": "多頭回檔"
+   "code": "6176",
+   "budget": 21994.66,
+   "stop": 69.9,
+   "target1": 79.1,
+   "pattern": "低檔止跌轉強"
   }
  ],
  "trades": [
@@ -465,6 +465,18 @@
    "reason": "持有到期",
    "held": 10,
    "pattern": "弱勢未止跌"
+  },
+  {
+   "code": "0055",
+   "name": "元大MSCI金融",
+   "entry_date": "2026-11-24",
+   "exit_date": "2026-12-09",
+   "entry": 40.94,
+   "exit": 39.59,
+   "net_pct": -3.6,
+   "reason": "停損",
+   "held": 8,
+   "pattern": "弱勢未止跌"
   }
  ],
  "equity": [
@@ -822,8 +834,13 @@
    "date": "2026-12-08",
    "equity": 72811.01,
    "index": 38886.28
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 73314.51,
+   "index": 38633.29
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-08"
+ "last_date": "2026-12-09"
 }

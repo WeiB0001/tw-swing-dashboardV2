@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-10 07:04",
-    "generated_iso": "2026-12-10T07:04:50+08:00",
+    "generated_at": "2026-12-10 18:15",
+    "generated_iso": "2026-12-10T18:15:07+08:00",
     "trade_date": "2026-12-10",
-    "run_type": "morning",
-    "data_date": "2026-12-09",
+    "run_type": "close",
+    "data_date": "2026-12-10",
     "scanned_count": 151,
     "qualified_count": 151,
     "universe_count": 151,
@@ -50,209 +50,168 @@
     "futures": [
       {
         "label": "那斯達克期貨",
-        "chg_pct": 1.23
+        "chg_pct": -1.15
       },
       {
         "label": "S&P 500 期貨",
-        "chg_pct": 0.42
+        "chg_pct": -0.72
       }
     ],
     "forecast": {
       "available": true,
-      "point": 0.86,
-      "low": -0.84,
-      "high": 2.55,
-      "basis": "以那斯達克期貨 +1.23% 代入",
-      "r2": 0.343,
+      "point": -0.66,
+      "low": -2.35,
+      "high": 1.03,
+      "basis": "以那斯達克期貨 -1.15% 代入",
+      "r2": 0.341,
       "samples": 250
     },
     "model": {
       "samples": 250,
-      "r2": 0.343,
-      "beta_nasdaq": 0.319,
-      "beta_sox": 0.249,
-      "resid_sd": 1.7
+      "r2": 0.341,
+      "beta_nasdaq": 0.307,
+      "beta_sox": 0.253,
+      "resid_sd": 1.69
     }
   },
   "signals": {
     "marks": {
       "6176": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
-      },
-      "3701": {
         "badge": "",
         "label": "",
         "streak": 2,
-        "rank_delta": 1,
-        "prev_rank": 3
-      },
-      "2471": {
-        "badge": "",
-        "label": "",
-        "streak": 2,
-        "rank_delta": -2,
+        "rank_delta": 0,
         "prev_rank": 1
       },
-      "6024": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
-      },
-      "2468": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
-      },
-      "3715": {
-        "badge": "↓",
-        "label": "名次下降 4 名",
-        "streak": 2,
-        "rank_delta": -4,
+      "3701": {
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
         "prev_rank": 2
       },
-      "2466": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+      "2471": {
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 3
       },
-      "2355": {
+      "6024": {
         "badge": "",
         "label": "",
         "streak": 2,
-        "rank_delta": 1,
-        "prev_rank": 9
+        "rank_delta": 0,
+        "prev_rank": 4
+      },
+      "2468": {
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 5
+      },
+      "3715": {
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 6
+      },
+      "2466": {
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 7
+      },
+      "2355": {
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 8
       },
       "4916": {
         "badge": "🔥",
-        "label": "連續入榜 5 日",
-        "streak": 5,
-        "rank_delta": -2,
-        "prev_rank": 7
+        "label": "連續入榜 6 日",
+        "streak": 6,
+        "rank_delta": 0,
+        "prev_rank": 9
       },
       "3661": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 10
       },
       "6526": {
         "badge": "🔥",
-        "label": "連續入榜 3 日",
-        "streak": 3,
-        "rank_delta": -1,
-        "prev_rank": 10
+        "label": "連續入榜 4 日",
+        "streak": 4,
+        "rank_delta": 0,
+        "prev_rank": 11
       },
       "2474": {
         "badge": "🔥",
-        "label": "連續入榜 3 日",
-        "streak": 3,
-        "rank_delta": -4,
-        "prev_rank": 8
+        "label": "連續入榜 4 日",
+        "streak": 4,
+        "rank_delta": 0,
+        "prev_rank": 12
       },
       "2327": {
-        "badge": "↑",
-        "label": "名次上升 3 名",
-        "streak": 2,
-        "rank_delta": 3,
-        "prev_rank": 16
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 13
       },
       "2367": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 14
       },
       "8996": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 15
       },
       "4904": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 16
       },
       "2383": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 17
       },
       "2855": {
-        "badge": "↓",
-        "label": "名次下降 7 名",
-        "streak": 2,
-        "rank_delta": -7,
-        "prev_rank": 11
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 18
       }
     },
-    "dropped": [
-      {
-        "symbol": "3029",
-        "prev_rank": 4,
-        "pattern": "強勢但已漲多"
-      },
-      {
-        "symbol": "2395",
-        "prev_rank": 5,
-        "pattern": "強勢但已漲多"
-      },
-      {
-        "symbol": "3035",
-        "prev_rank": 6,
-        "pattern": "多頭回檔"
-      },
-      {
-        "symbol": "6672",
-        "prev_rank": 12,
-        "pattern": "區間整理"
-      },
-      {
-        "symbol": "2851",
-        "prev_rank": 13,
-        "pattern": "區間整理"
-      },
-      {
-        "symbol": "4938",
-        "prev_rank": 14,
-        "pattern": "區間整理"
-      },
-      {
-        "symbol": "3481",
-        "prev_rank": 15,
-        "pattern": "區間整理"
-      },
-      {
-        "symbol": "2345",
-        "prev_rank": 17,
-        "pattern": "區間整理"
-      }
-    ],
-    "new_count": 9,
-    "hot_count": 3,
+    "dropped": [],
+    "new_count": 0,
+    "hot_count": 9,
     "history_days": 40
   },
   "portfolio": {
     "initial": 100000.0,
-    "equity": 73314.51,
-    "total_return": -26.69,
+    "equity": 73581.57,
+    "total_return": -26.42,
     "benchmark_return": -13.69,
     "trades": 37,
     "win_rate": 29.7,
@@ -264,7 +223,7 @@
         "code": "2801",
         "name": "彰銀",
         "entry": 25.75,
-        "held": 3,
+        "held": 4,
         "stop": 24.6,
         "target1": 27.56
       },
@@ -272,12 +231,20 @@
         "code": "3715",
         "name": "定穎投控",
         "entry": 141.5,
-        "held": 0,
+        "held": 1,
         "stop": 131.49,
         "target1": 177.0
+      },
+      {
+        "code": "6176",
+        "name": "瑞儀",
+        "entry": 73.2,
+        "held": 0,
+        "stop": 69.9,
+        "target1": 79.1
       }
     ],
-    "pending": 1,
+    "pending": 0,
     "recent": [
       {
         "code": "0055",
@@ -340,7 +307,7 @@
         "pattern": "弱勢未止跌"
       }
     ],
-    "days": 72
+    "days": 73
   },
   "backtest": {
     "generated_at": "2026-12-06 06:34",
@@ -1343,11 +1310,11 @@
       "regime": "bear",
       "rank": 1,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 1
       },
       "momentum_score": 37.5,
       "momentum_hits": [
@@ -1606,11 +1573,11 @@
       "regime": "bear",
       "rank": 4,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 4
       },
       "momentum_score": 50.0,
       "momentum_hits": [
@@ -2365,11 +2332,11 @@
       "regime": "bear",
       "rank": 7,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 7
       },
       "momentum_score": 37.5,
       "momentum_hits": [
@@ -3115,11 +3082,11 @@
       "regime": "bear",
       "rank": 16,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 16
       },
       "momentum_score": 37.5,
       "momentum_hits": [
@@ -6839,11 +6806,11 @@
       "regime": "bear",
       "rank": 2,
       "mark": {
-        "badge": "",
-        "label": "",
-        "streak": 2,
-        "rank_delta": 1,
-        "prev_rank": 3
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 2
       },
       "momentum_score": 63.0,
       "momentum_hits": [
@@ -7363,11 +7330,11 @@
       "regime": "bear",
       "rank": 3,
       "mark": {
-        "badge": "",
-        "label": "",
-        "streak": 2,
-        "rank_delta": -2,
-        "prev_rank": 1
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 3
       },
       "momentum_score": 0.0,
       "momentum_hits": [
@@ -8140,11 +8107,11 @@
       "regime": "bear",
       "rank": 18,
       "mark": {
-        "badge": "↓",
-        "label": "名次下降 7 名",
-        "streak": 2,
-        "rank_delta": -7,
-        "prev_rank": 11
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 18
       },
       "momentum_score": 13.0,
       "momentum_hits": [
@@ -8179,7 +8146,7 @@
       "rank_score": 25.2,
       "final_rank": 31,
       "top_fill": false,
-      "edge": "各項都在中段：RSI 48、量能 1.3 倍、距前高 9.4%、風報 2.0:1，沒有明顯優於同榜其他標的的地方。"
+      "edge": "已連續入榜 3 日，訊號沒有斷過。"
     },
     {
       "code": "00992A",
@@ -8652,10 +8619,10 @@
       "rank": 11,
       "mark": {
         "badge": "🔥",
-        "label": "連續入榜 3 日",
-        "streak": 3,
-        "rank_delta": -1,
-        "prev_rank": 10
+        "label": "連續入榜 4 日",
+        "streak": 4,
+        "rank_delta": 0,
+        "prev_rank": 11
       },
       "momentum_score": 13.0,
       "momentum_hits": [
@@ -8690,7 +8657,7 @@
       "rank_score": 22.5,
       "final_rank": 33,
       "top_fill": false,
-      "edge": "已連續入榜 3 日，訊號沒有斷過。"
+      "edge": "已連續入榜 4 日，訊號沒有斷過。"
     },
     {
       "code": "00728",
@@ -11975,10 +11942,10 @@
       "rank": 12,
       "mark": {
         "badge": "🔥",
-        "label": "連續入榜 3 日",
-        "streak": 3,
-        "rank_delta": -4,
-        "prev_rank": 8
+        "label": "連續入榜 4 日",
+        "streak": 4,
+        "rank_delta": 0,
+        "prev_rank": 12
       },
       "momentum_score": 0.5,
       "momentum_hits": [
@@ -12499,11 +12466,11 @@
       "regime": "bear",
       "rank": 6,
       "mark": {
-        "badge": "↓",
-        "label": "名次下降 4 名",
-        "streak": 2,
-        "rank_delta": -4,
-        "prev_rank": 2
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 6
       },
       "momentum_score": 0.0,
       "momentum_hits": [],
@@ -13256,11 +13223,11 @@
       "regime": "bear",
       "rank": 5,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 5
       },
       "momentum_score": 0.0,
       "momentum_hits": [
@@ -13764,11 +13731,11 @@
       "regime": "bear",
       "rank": 8,
       "mark": {
-        "badge": "",
-        "label": "",
-        "streak": 2,
-        "rank_delta": 1,
-        "prev_rank": 9
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 8
       },
       "momentum_score": 0.0,
       "momentum_hits": [
@@ -14019,10 +13986,10 @@
       "rank": 9,
       "mark": {
         "badge": "🔥",
-        "label": "連續入榜 5 日",
-        "streak": 5,
-        "rank_delta": -2,
-        "prev_rank": 7
+        "label": "連續入榜 6 日",
+        "streak": 6,
+        "rank_delta": 0,
+        "prev_rank": 9
       },
       "momentum_score": 0.5,
       "momentum_hits": [
@@ -14523,11 +14490,11 @@
       "regime": "bear",
       "rank": 15,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 15
       },
       "momentum_score": 0.0,
       "momentum_hits": [],
@@ -18729,11 +18696,11 @@
       "regime": "bear",
       "rank": 14,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 14
       },
       "momentum_score": 0.0,
       "momentum_hits": [],
@@ -20223,11 +20190,11 @@
       "regime": "bear",
       "rank": 10,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 10
       },
       "momentum_score": 0.0,
       "momentum_hits": [],
@@ -23199,11 +23166,11 @@
       "regime": "bear",
       "rank": 17,
       "mark": {
-        "badge": "🆕",
-        "label": "今日新訊號",
-        "streak": 1,
-        "rank_delta": null,
-        "prev_rank": null
+        "badge": "",
+        "label": "",
+        "streak": 2,
+        "rank_delta": 0,
+        "prev_rank": 17
       },
       "momentum_score": 0.0,
       "momentum_hits": [],
@@ -24192,11 +24159,11 @@
       "regime": "bear",
       "rank": 13,
       "mark": {
-        "badge": "↑",
-        "label": "名次上升 3 名",
-        "streak": 2,
-        "rank_delta": 3,
-        "prev_rank": 16
+        "badge": "🔥",
+        "label": "連續入榜 3 日",
+        "streak": 3,
+        "rank_delta": 0,
+        "prev_rank": 13
       },
       "momentum_score": 0.0,
       "momentum_hits": [],

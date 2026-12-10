@@ -1,5 +1,5 @@
 {
- "cash": 21994.65569000001,
+ "cash": 1.7156900000081805,
  "positions": [
   {
    "code": "2801",
@@ -7,7 +7,7 @@
    "shares": 1099,
    "entry": 25.75,
    "entry_date": "2026-12-04",
-   "held": 3,
+   "held": 4,
    "stop": 24.6,
    "target1": 27.56,
    "pattern": "低檔止跌轉強"
@@ -18,21 +18,24 @@
    "shares": 160,
    "entry": 141.5,
    "entry_date": "2026-12-09",
-   "held": 0,
+   "held": 1,
    "stop": 131.49,
    "target1": 177.0,
    "pattern": "多頭回檔"
-  }
- ],
- "pending": [
+  },
   {
    "code": "6176",
-   "budget": 21994.66,
+   "name": "瑞儀",
+   "shares": 300,
+   "entry": 73.2,
+   "entry_date": "2026-12-10",
+   "held": 0,
    "stop": 69.9,
    "target1": 79.1,
    "pattern": "低檔止跌轉強"
   }
  ],
+ "pending": [],
  "trades": [
   {
    "code": "2845",
@@ -839,8 +842,13 @@
    "date": "2026-12-09",
    "equity": 73314.51,
    "index": 38633.29
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 73581.57,
+   "index": 38633.29
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-09"
+ "last_date": "2026-12-10"
 }

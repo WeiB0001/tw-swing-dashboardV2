@@ -7,7 +7,7 @@
    "shares": 1099,
    "entry": 25.75,
    "entry_date": "2026-12-04",
-   "held": 4,
+   "held": 5,
    "stop": 24.6,
    "target1": 27.56,
    "pattern": "低檔止跌轉強"
@@ -18,7 +18,7 @@
    "shares": 160,
    "entry": 141.5,
    "entry_date": "2026-12-09",
-   "held": 1,
+   "held": 2,
    "stop": 131.49,
    "target1": 177.0,
    "pattern": "多頭回檔"
@@ -29,7 +29,7 @@
    "shares": 300,
    "entry": 73.2,
    "entry_date": "2026-12-10",
-   "held": 0,
+   "held": 1,
    "stop": 69.9,
    "target1": 79.1,
    "pattern": "低檔止跌轉強"
@@ -847,8 +847,13 @@
    "date": "2026-12-10",
    "equity": 73581.57,
    "index": 38633.29
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 76531.27,
+   "index": 38880.12
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-10"
+ "last_date": "2026-12-11"
 }

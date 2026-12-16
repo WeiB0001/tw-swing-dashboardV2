@@ -1,5 +1,5 @@
 {
- "cash": 26996.562590000012,
+ "cash": 777.2925900000118,
  "positions": [
   {
    "code": "3715",
@@ -7,7 +7,7 @@
    "shares": 160,
    "entry": 141.5,
    "entry_date": "2026-12-09",
-   "held": 4,
+   "held": 5,
    "stop": 131.49,
    "target1": 177.0,
    "pattern": "多頭回檔"
@@ -18,21 +18,24 @@
    "shares": 300,
    "entry": 73.2,
    "entry_date": "2026-12-10",
-   "held": 3,
+   "held": 4,
    "stop": 69.9,
    "target1": 79.1,
    "pattern": "低檔止跌轉強"
-  }
- ],
- "pending": [
+  },
   {
    "code": "1590",
-   "budget": 26996.56,
+   "name": "亞德客-KY",
+   "shares": 28,
+   "entry": 935.0,
+   "entry_date": "2026-12-16",
+   "held": 0,
    "stop": 897.81,
    "target1": 1074.0,
    "pattern": "弱勢未止跌"
   }
  ],
+ "pending": [],
  "trades": [
   {
    "code": "2845",
@@ -871,8 +874,13 @@
    "date": "2026-12-15",
    "equity": 72266.56,
    "index": 37028.17
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 71783.29,
+   "index": 36102.06
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-15"
+ "last_date": "2026-12-16"
 }

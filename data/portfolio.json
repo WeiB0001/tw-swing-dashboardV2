@@ -1,24 +1,13 @@
 {
- "cash": 777.2925900000118,
+ "cash": 24661.412590000014,
  "positions": [
-  {
-   "code": "3715",
-   "name": "定穎投控",
-   "shares": 160,
-   "entry": 141.5,
-   "entry_date": "2026-12-09",
-   "held": 9,
-   "stop": 131.49,
-   "target1": 177.0,
-   "pattern": "多頭回檔"
-  },
   {
    "code": "6176",
    "name": "瑞儀",
    "shares": 300,
    "entry": 73.2,
    "entry_date": "2026-12-10",
-   "held": 8,
+   "held": 9,
    "stop": 69.9,
    "target1": 79.1,
    "pattern": "低檔止跌轉強"
@@ -29,13 +18,21 @@
    "shares": 28,
    "entry": 935.0,
    "entry_date": "2026-12-16",
-   "held": 4,
+   "held": 5,
    "stop": 897.81,
    "target1": 1074.0,
    "pattern": "弱勢未止跌"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "code": "6515",
+   "budget": 24661.41,
+   "stop": 2614.35,
+   "target1": 3738.01,
+   "pattern": "弱勢未止跌"
+  }
+ ],
  "trades": [
   {
    "code": "2845",
@@ -492,6 +489,18 @@
    "reason": "停損",
    "held": 7,
    "pattern": "低檔止跌轉強"
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "entry_date": "2026-12-09",
+   "exit_date": "2026-12-23",
+   "entry": 141.5,
+   "exit": 149.5,
+   "net_pct": 5.35,
+   "reason": "持有到期",
+   "held": 10,
+   "pattern": "多頭回檔"
   }
  ],
  "equity": [
@@ -899,8 +908,13 @@
    "date": "2026-12-22",
    "equity": 76957.29,
    "index": 39520.69
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 77131.41,
+   "index": 38667.49
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-22"
+ "last_date": "2026-12-23"
 }

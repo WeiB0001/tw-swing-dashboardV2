@@ -676,13 +676,13 @@ footer{text-align:center;font-size:11.5px;color:#5A6672;padding:8px 0 4px;line-h
 
       <div class="us-fc">
 <b class="lamp bull">🟢 海外環境偏多</b>
-        <div class="us-fine mono">中央估計 +0.33%
-          · 區間 -1.39% ～ +2.06%
-          · R² 0.344 · N 250</div>
+        <div class="us-fine mono">中央估計 +0.34%
+          · 區間 -1.39% ～ +2.07%
+          · R² 0.345 · N 250</div>
       </div>
       <p class="us-note">
         這是「台股當日漲跌 ≈ a + b×前夜那斯達克 + c×前夜費半」的迴歸外推，
-        用現在的美股期貨代替今晚尚未發生的美股。R² 0.344 代表美股只能解釋台股約
+        用現在的美股期貨代替今晚尚未發生的美股。R² 0.345 代表美股只能解釋台股約
         34% 的波動，其餘來自台股自身的籌碼與消息面。
         <b>這是統計相關性，不是預測，更不是投資建議。</b>
         個股排名以大盤狀態與歷史期望值為準，這個燈號不參與排序。
@@ -692,10 +692,10 @@ footer{text-align:center;font-size:11.5px;color:#5A6672;padding:8px 0 4px;line-h
 
     <div class="refresh-msg" id="refresh-msg" hidden></div>
     <div class="stamp">
-      <span id="freshness">更新時間 <b class="mono">2026-12-25 10:16</b></span>
+      <span id="freshness">更新時間 <b class="mono">2026-12-25 23:28</b></span>
       <span>行情資料日 <b class="mono">2026-12-24</b></span>
-      <span>06:00 海外盤更新
-        <b class="mono">2026-12-25 10:16</b></span>
+      <span>16:00 收盤更新
+        <b class="mono">2026-12-25 23:28</b></span>
       <button type="button" class="btn-refresh" id="btn-refresh">↻ 更新數據</button>
       <span>掃描 <b class="mono">150</b> 檔</span>
     </div>
@@ -32035,7 +32035,7 @@ data-trigger="358.52" data-stop="312.67" data-t1="404.0" data-t2="489.0" data-ty
 
   <footer>
     台股價差機會自動儀表板 · 每日收盤後由 GitHub Actions 自動更新<br>
-    <span class="mono">2026-12-25 10:16</span>
+    <span class="mono">2026-12-25 23:28</span>
   </footer>
 </div>
 
@@ -32046,7 +32046,7 @@ data-trigger="358.52" data-stop="312.67" data-t1="404.0" data-t2="489.0" data-ty
 (function () {
   "use strict";
 
-  var GENERATED = "2026-12-25T10:16:19+08:00";
+  var GENERATED = "2026-12-25T23:28:21+08:00";
   var TRADE_DATE = "2026-12-25";
 
   /* ---- 1) 註冊 service worker：離線可看、開啟秒開 ---- */
@@ -32067,7 +32067,7 @@ data-trigger="358.52" data-stop="312.67" data-t1="404.0" data-t2="489.0" data-ty
     else if (mins < 1440) word = Math.floor(mins / 60) + " 小時前更新";
     else word = Math.floor(mins / 1440) + " 天前更新";
     freshness.innerHTML = '<b>' + word + '</b>';
-    freshness.title = "更新時間 2026-12-25 10:16";
+    freshness.title = "更新時間 2026-12-25 23:28";
   }
   renderFreshness();
   setInterval(renderFreshness, 60000);
@@ -32090,7 +32090,7 @@ data-trigger="358.52" data-stop="312.67" data-t1="404.0" data-t2="489.0" data-ty
      ---------------------------------------------------------------------- */
   var refreshBtn = document.getElementById("btn-refresh");
   var refreshMsg = document.getElementById("refresh-msg");
-  var CURRENT_STAMP = "2026-12-25 10:16";
+  var CURRENT_STAMP = "2026-12-25 23:28";
 
   function showMsg(text, isNew) {
     if (!refreshMsg) return;

@@ -1,5 +1,5 @@
 {
- "cash": 24342.187590000012,
+ "cash": 20950.75764000001,
  "positions": [
   {
    "code": "1590",
@@ -7,30 +7,30 @@
    "shares": 28,
    "entry": 935.0,
    "entry_date": "2026-12-16",
-   "held": 6,
+   "held": 7,
    "stop": 897.81,
    "target1": 1074.0,
    "pattern": "弱勢未止跌"
   },
   {
-   "code": "6515",
-   "name": "穎崴",
-   "shares": 8,
-   "entry": 2900.0,
-   "entry_date": "2026-12-24",
+   "code": "2412",
+   "name": "中華電",
+   "shares": 143,
+   "entry": 169.5,
+   "entry_date": "2026-12-28",
    "held": 0,
-   "stop": 2614.35,
-   "target1": 3738.01,
-   "pattern": "弱勢未止跌"
+   "stop": 165.72,
+   "target1": 176.22,
+   "pattern": "多頭回檔"
   }
  ],
  "pending": [
   {
-   "code": "2412",
-   "budget": 24342.19,
-   "stop": 165.72,
-   "target1": 176.22,
-   "pattern": "多頭回檔"
+   "code": "00918",
+   "budget": 20950.76,
+   "stop": 26.95,
+   "target1": 28.9,
+   "pattern": "低檔止跌轉強"
   }
  ],
  "trades": [
@@ -513,6 +513,18 @@
    "reason": "持有到期",
    "held": 10,
    "pattern": "低檔止跌轉強"
+  },
+  {
+   "code": "6515",
+   "name": "穎崴",
+   "entry_date": "2026-12-24",
+   "exit_date": "2026-12-28",
+   "entry": 2900.0,
+   "exit": 2614.35,
+   "net_pct": -10.15,
+   "reason": "停損",
+   "held": 1,
+   "pattern": "弱勢未止跌"
   }
  ],
  "equity": [
@@ -930,8 +942,13 @@
    "date": "2026-12-24",
    "equity": 73802.19,
    "index": 37271.13
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 74100.76,
+   "index": 38040.02
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-24"
+ "last_date": "2026-12-28"
 }

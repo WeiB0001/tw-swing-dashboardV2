@@ -1,24 +1,13 @@
 {
- "cash": 10.975010000009206,
+ "cash": 28528.13501000001,
  "positions": [
-  {
-   "code": "1590",
-   "name": "亞德客-KY",
-   "shares": 28,
-   "entry": 935.0,
-   "entry_date": "2026-12-16",
-   "held": 9,
-   "stop": 897.81,
-   "target1": 1074.0,
-   "pattern": "弱勢未止跌"
-  },
   {
    "code": "2412",
    "name": "中華電",
    "shares": 143,
    "entry": 169.5,
    "entry_date": "2026-12-28",
-   "held": 2,
+   "held": 3,
    "stop": 165.72,
    "target1": 176.22,
    "pattern": "多頭回檔"
@@ -29,13 +18,21 @@
    "shares": 754,
    "entry": 27.73,
    "entry_date": "2026-12-29",
-   "held": 1,
+   "held": 2,
    "stop": 26.95,
    "target1": 28.9,
    "pattern": "低檔止跌轉強"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "code": "3017",
+   "budget": 28528.14,
+   "stop": 2115.0,
+   "target1": 2872.9,
+   "pattern": "低檔止跌轉強"
+  }
+ ],
  "trades": [
   {
    "code": "2845",
@@ -528,6 +525,18 @@
    "reason": "停損",
    "held": 1,
    "pattern": "弱勢未止跌"
+  },
+  {
+   "code": "1590",
+   "name": "亞德客-KY",
+   "entry_date": "2026-12-16",
+   "exit_date": "2026-12-31",
+   "entry": 935.0,
+   "exit": 1020.0,
+   "net_pct": 8.79,
+   "reason": "持有到期",
+   "held": 10,
+   "pattern": "弱勢未止跌"
   }
  ],
  "equity": [
@@ -960,8 +969,13 @@
    "date": "2026-12-30",
    "equity": 74483.58,
    "index": 38774.44
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 74755.62,
+   "index": 39075.91
   }
  ],
  "start_index": 44762.32,
- "last_date": "2026-12-30"
+ "last_date": "2026-12-31"
 }
